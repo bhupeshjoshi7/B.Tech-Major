@@ -4,7 +4,7 @@ import yaml
 import matplotlib.pyplot as plt
 
 # === Paths ===
-DATASET_PATH = "/home/ubuntu/usa_final/aayush_dataset"
+DATASET_PATH = "../dataset"
 dataset_yaml_path = os.path.join(DATASET_PATH, "dataset.yaml")
 
 # === Load YAML and Class Weights ===
