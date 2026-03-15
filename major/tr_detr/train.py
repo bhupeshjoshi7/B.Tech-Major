@@ -3,7 +3,7 @@ from ultralytics import RTDETR
 import yaml
 import matplotlib.pyplot as plt
 
-DATASET_PATH = "usa_v4"
+DATASET_PATH = "E://Downloads//major/dataset"
 
 def load_dataset_yaml(yaml_path):
     with open(yaml_path, 'r') as file:
