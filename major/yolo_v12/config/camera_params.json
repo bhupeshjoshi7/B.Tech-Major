@@ -1,0 +1,12 @@
+{
+  "camera_height": 1.5,
+  "tilt_angle": 15.0,
+  "fov_horizontal": 90.0,
+  "fov_vertical": 60.0,
+  "frame_width": 1920,
+  "frame_height": 1080,
+  "calibration_method": "manual",
+  "calibration_date": "2026-04-20",
+  "validation_error_pct": null,
+  "notes": "Dashcam mounted on vehicle dashboard"
+}

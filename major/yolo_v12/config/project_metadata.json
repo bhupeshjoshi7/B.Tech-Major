@@ -1,0 +1,14 @@
+{
+  "project_name": "RoadVision",
+  "description": "End-to-end road defect detection and maintenance planning",
+  "created": "2026-04-20",
+  "model_used": "yolo_v12",
+  "base_path": ".",
+  "modules": {
+    "1": "Pixel to Metric Conversion",
+    "2": "LLM-based Cost Estimation",
+    "3": "Road Quality Index (RQI)",
+    "4": "Interactive Dashboard",
+    "5": "GPS Synchronization (optional)"
+  }
+}

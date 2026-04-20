@@ -1,0 +1,5505 @@
+[
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.631668746471405,
+      "bbox_pixels": [
+        2126.830810546875,
+        836.6367797851562,
+        3728.38330078125,
+        2160.0
+      ],
+      "width_m": 2.87,
+      "height_m": 3.068,
+      "area_sqm": 8.805,
+      "ground_distance_m": 1.72,
+      "frame_number": 0,
+      "timestamp_sec": 0.0,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to excavate the damaged area and replace it with new asphalt. This method is outlined in IRC:81 as a suitable approach for localized repairs.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.5,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 1500
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 5,
+          "unit": "liters",
+          "rate": 250,
+          "amount": 1250
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3750,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 8.805
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.29971012473106384,
+      "bbox_pixels": [
+        3289.8134765625,
+        1143.2091064453125,
+        3639.60498046875,
+        1644.189697265625
+      ],
+      "width_m": 0.649,
+      "height_m": 0.986,
+      "area_sqm": 0.64,
+      "ground_distance_m": 1.78,
+      "frame_number": 0,
+      "timestamp_sec": 0.0,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using bituminous material as per IRC:81 guidelines for cracks and low severity potholes.",
+      "materials": [
+        {
+          "item": "Bituminous cold mix",
+          "quantity": 0.64,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 1920
+        },
+        {
+          "item": "Aggregate for patching",
+          "quantity": 0.64,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 640
+        },
+        {
+          "item": "Sealant for crack filling",
+          "quantity": 1,
+          "unit": "liters",
+          "rate": 500,
+          "amount": 500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4060,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.64
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.45071813464164734,
+      "bbox_pixels": [
+        2140.0634765625,
+        849.7531127929688,
+        3744.177490234375,
+        2160.0
+      ],
+      "width_m": 2.869,
+      "height_m": 3.0,
+      "area_sqm": 8.607,
+      "ground_distance_m": 1.72,
+      "frame_number": 1,
+      "timestamp_sec": 0.03369920634920635,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching using Hot Mix Asphalt as per IRC:81",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 8.607,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 25821
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 2,
+          "unit": "kg",
+          "rate": 200,
+          "amount": 400
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 600,
+        "amount": 1800
+      },
+      "total_cost": 27921,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 8.607
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.5957547426223755,
+      "bbox_pixels": [
+        2128.171875,
+        836.4888305664062,
+        3804.160400390625,
+        2160.0
+      ],
+      "width_m": 3.003,
+      "height_m": 3.069,
+      "area_sqm": 9.217,
+      "ground_distance_m": 1.72,
+      "frame_number": 2,
+      "timestamp_sec": 0.0673984126984127,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using Hot Mix Asphalt (HMA) as per IRC:81 recommendations.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt (HMA)",
+          "quantity": 9.217,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 23042.5
+        },
+        {
+          "item": "Aggregate Base Course",
+          "quantity": 9.217,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 13825.5
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.5,
+          "unit": "tons",
+          "rate": 50000,
+          "amount": 25000
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 500,
+        "amount": 1500
+      },
+      "total_cost": 63367,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 9.217
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2846866846084595,
+      "bbox_pixels": [
+        3363.733154296875,
+        1133.5924072265625,
+        3681.6240234375,
+        1606.001953125
+      ],
+      "width_m": 0.595,
+      "height_m": 0.937,
+      "area_sqm": 0.558,
+      "ground_distance_m": 1.8,
+      "frame_number": 2,
+      "timestamp_sec": 0.0673984126984127,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot applied sealant or cold applied sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot applied sealant",
+          "quantity": 0.558,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 1674
+        },
+        {
+          "item": "Crack filler materials",
+          "quantity": 0.558,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 558
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3232,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.558
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.43348726630210876,
+      "bbox_pixels": [
+        2136.393310546875,
+        837.24462890625,
+        3815.304931640625,
+        2160.0
+      ],
+      "width_m": 3.008,
+      "height_m": 3.065,
+      "area_sqm": 9.22,
+      "ground_distance_m": 1.72,
+      "frame_number": 3,
+      "timestamp_sec": 0.10109761904761905,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair as per IRC:81, which involves removing the damaged area and replacing it with new asphalt material.",
+      "materials": [
+        {
+          "item": "Asphalt Concrete",
+          "quantity": 9.22,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 23050
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 500,
+          "amount": 500
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 500,
+        "amount": 1500
+      },
+      "total_cost": 25050,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 9.22
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.4748152196407318,
+      "bbox_pixels": [
+        2.8216552734375,
+        515.5497436523438,
+        3833.1103515625,
+        2160.0
+      ],
+      "width_m": 7.265,
+      "height_m": 7.013,
+      "area_sqm": 50.949,
+      "ground_distance_m": 1.82,
+      "frame_number": 4,
+      "timestamp_sec": 0.1347968253968254,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold Mix Asphalt Patching (IRC:81)",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 50.949,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 127372.5
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 1.5,
+          "unit": "ton",
+          "rate": 2000,
+          "amount": 3000
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 134372.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 50.949
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.4685876965522766,
+      "bbox_pixels": [
+        3223.799560546875,
+        1708.405517578125,
+        3828.214599609375,
+        2160.0
+      ],
+      "width_m": 0.998,
+      "height_m": 0.77,
+      "area_sqm": 0.769,
+      "ground_distance_m": 1.59,
+      "frame_number": 4,
+      "timestamp_sec": 0.1347968253968254,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair (IRC:81)",
+      "materials": [
+        {
+          "item": "Bituminous Material",
+          "quantity": 0.769,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2307
+        },
+        {
+          "item": "Sealant",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 200,
+          "amount": 200
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3507,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.769
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2586703300476074,
+      "bbox_pixels": [
+        2139.1728515625,
+        847.9411010742188,
+        3820.54345703125,
+        2160.0
+      ],
+      "width_m": 3.008,
+      "height_m": 3.009,
+      "area_sqm": 9.052,
+      "ground_distance_m": 1.72,
+      "frame_number": 4,
+      "timestamp_sec": 0.1347968253968254,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Overlay with hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 9.052,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 22630
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 23630,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 9.052
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3369971811771393,
+      "bbox_pixels": [
+        3255.627685546875,
+        1693.2139892578125,
+        3838.295654296875,
+        2152.794677734375
+      ],
+      "width_m": 0.963,
+      "height_m": 0.785,
+      "area_sqm": 0.756,
+      "ground_distance_m": 1.59,
+      "frame_number": 5,
+      "timestamp_sec": 0.16849603174603175,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Seal the cracks using appropriate sealant and overlay with a thin layer of bituminous mix as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 100
+        },
+        {
+          "item": "Bituminous Mix",
+          "quantity": 0.756,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2268
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4368,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.756
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.3290013372898102,
+      "bbox_pixels": [
+        0.195556640625,
+        452.30108642578125,
+        3807.70263671875,
+        2160.0
+      ],
+      "width_m": 7.324,
+      "height_m": 9.592,
+      "area_sqm": 70.252,
+      "ground_distance_m": 1.85,
+      "frame_number": 5,
+      "timestamp_sec": 0.16849603174603175,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Asphalt concrete",
+          "quantity": 70.252,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 1756300
+        }
+      ],
+      "labor": {
+        "person_days": 4,
+        "rate_per_day": 600,
+        "amount": 2400
+      },
+      "total_cost": 1768700,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 70.252
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2666563093662262,
+      "bbox_pixels": [
+        2977.301025390625,
+        934.1580200195312,
+        3837.4404296875,
+        2157.495849609375
+      ],
+      "width_m": 1.521,
+      "height_m": 2.614,
+      "area_sqm": 3.977,
+      "ground_distance_m": 1.7,
+      "frame_number": 5,
+      "timestamp_sec": 0.16849603174603175,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to carry out localized patching using a suitable bituminous mix. This involves removing the damaged surface layer and filling it with a new layer of bituminous material.",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 3.977,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 7954
+        },
+        {
+          "item": "Binder (if needed)",
+          "quantity": 1,
+          "unit": "kg",
+          "rate": 300,
+          "amount": 300
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.5,
+          "unit": "ton",
+          "rate": 1000,
+          "amount": 500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 9764,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.977
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.4871634542942047,
+      "bbox_pixels": [
+        1311.63134765625,
+        1824.0714111328125,
+        2070.445556640625,
+        2158.01171875
+      ],
+      "width_m": 1.245,
+      "height_m": 0.564,
+      "area_sqm": 0.703,
+      "ground_distance_m": 1.58,
+      "frame_number": 6,
+      "timestamp_sec": 0.2021952380952381,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing as per IRC:81 guidelines for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt (HMA)",
+          "quantity": 0.703,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2109
+        },
+        {
+          "item": "Bituminous Binder",
+          "quantity": 0.0703,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 140.6
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4249.6,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.703
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.34413450956344604,
+      "bbox_pixels": [
+        1.07373046875,
+        439.7047119140625,
+        3812.68359375,
+        2160.0
+      ],
+      "width_m": 7.353,
+      "height_m": 10.365,
+      "area_sqm": 76.215,
+      "ground_distance_m": 1.85,
+      "frame_number": 6,
+      "timestamp_sec": 0.2021952380952381,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and overlay as per IRC:81 guidelines for localized defects.",
+      "materials": [
+        {
+          "item": "Asphalt mix for patching",
+          "quantity": 76.215,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 190537.5
+        },
+        {
+          "item": "Bitumen emulsion for bonding",
+          "quantity": 76.215,
+          "unit": "liters",
+          "rate": 100,
+          "amount": 7621.5
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 500,
+        "amount": 1500
+      },
+      "total_cost": 198659,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 76.215
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3285360634326935,
+      "bbox_pixels": [
+        1279.0196533203125,
+        1789.207763671875,
+        2099.234375,
+        2150.505126953125
+      ],
+      "width_m": 1.349,
+      "height_m": 0.612,
+      "area_sqm": 0.826,
+      "ground_distance_m": 1.58,
+      "frame_number": 7,
+      "timestamp_sec": 0.23589444444444443,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Surface patching using hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.826,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2478
+        },
+        {
+          "item": "Tack Coat",
+          "quantity": 0.826,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 1239
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4717,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.826
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.31497886776924133,
+      "bbox_pixels": [
+        3023.559814453125,
+        1098.5653076171875,
+        3839.757568359375,
+        2131.664794921875
+      ],
+      "width_m": 1.419,
+      "height_m": 2.014,
+      "area_sqm": 2.858,
+      "ground_distance_m": 1.67,
+      "frame_number": 7,
+      "timestamp_sec": 0.23589444444444443,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 2.858,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 7145
+        },
+        {
+          "item": "Crack sealant",
+          "quantity": 1,
+          "unit": "kg",
+          "rate": 500,
+          "amount": 500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 8645,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 2.858
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.29821130633354187,
+      "bbox_pixels": [
+        4.2421875,
+        415.6900634765625,
+        3568.710205078125,
+        2160.0
+      ],
+      "width_m": 6.916,
+      "height_m": 12.265,
+      "area_sqm": 84.822,
+      "ground_distance_m": 1.86,
+      "frame_number": 7,
+      "timestamp_sec": 0.23589444444444443,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full Depth Repair as per IRC:81 guidelines, involving the removal and replacement of the damaged road surface.",
+      "materials": [
+        {
+          "item": "Asphalt Concrete",
+          "quantity": 84.822,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 169644
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 84.822,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 8482.2
+        },
+        {
+          "item": "Aggregate Base Material",
+          "quantity": 84.822,
+          "unit": "m\u00b2",
+          "rate": 300,
+          "amount": 25446.6
+        }
+      ],
+      "labor": {
+        "person_days": 5,
+        "rate_per_day": 500,
+        "amount": 2500
+      },
+      "total_cost": 203072.8,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 84.822
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.31367748975753784,
+      "bbox_pixels": [
+        3006.80224609375,
+        914.033935546875,
+        3838.6328125,
+        2118.104736328125
+      ],
+      "width_m": 1.483,
+      "height_m": 2.615,
+      "area_sqm": 3.877,
+      "ground_distance_m": 1.71,
+      "frame_number": 8,
+      "timestamp_sec": 0.2695936507936508,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full depth patching as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 3.877,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 9692.5
+        },
+        {
+          "item": "Tack Coat",
+          "quantity": 0.3877,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 38.77
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 3.877,
+          "unit": "m\u00b2",
+          "rate": 300,
+          "amount": 1163.1
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 11894.37,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.877
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.27455762028694153,
+      "bbox_pixels": [
+        1304.755126953125,
+        1736.4178466796875,
+        2153.678466796875,
+        2119.779052734375
+      ],
+      "width_m": 1.403,
+      "height_m": 0.653,
+      "area_sqm": 0.916,
+      "ground_distance_m": 1.59,
+      "frame_number": 8,
+      "timestamp_sec": 0.2695936507936508,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Overlay with hot mix asphalt as per IRC:81 recommendations for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 0.916,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 3216
+        },
+        {
+          "item": "Emulsified asphalt for tack coat",
+          "quantity": 0.916,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 183.2
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4399.2,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.916
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.4144385755062103,
+      "bbox_pixels": [
+        3375.12744140625,
+        1617.123779296875,
+        3838.562255859375,
+        1994.2470703125
+      ],
+      "width_m": 0.778,
+      "height_m": 0.654,
+      "area_sqm": 0.509,
+      "ground_distance_m": 1.61,
+      "frame_number": 9,
+      "timestamp_sec": 0.30329285714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.509,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 1527
+        },
+        {
+          "item": "Bitumen emulsion",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 60,
+          "amount": 60
+        },
+        {
+          "item": "Geotextile fabric",
+          "quantity": 1,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 100
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2687,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.509
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.33060625195503235,
+      "bbox_pixels": [
+        4.5260009765625,
+        521.0355834960938,
+        3588.619873046875,
+        2160.0
+      ],
+      "width_m": 6.79,
+      "height_m": 6.855,
+      "area_sqm": 46.55,
+      "ground_distance_m": 1.82,
+      "frame_number": 9,
+      "timestamp_sec": 0.30329285714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing according to IRC:81",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 46.55,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 93100
+        },
+        {
+          "item": "Aggregate for base course",
+          "quantity": 46.55,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 46550
+        },
+        {
+          "item": "Prime coat",
+          "quantity": 46.55,
+          "unit": "m\u00b2",
+          "rate": 500,
+          "amount": 23275
+        }
+      ],
+      "labor": {
+        "person_days": 5,
+        "rate_per_day": 700,
+        "amount": 3500
+      },
+      "total_cost": 188925,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 46.55
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.28064852952957153,
+      "bbox_pixels": [
+        2551.0439453125,
+        2006.422119140625,
+        3055.3125,
+        2160.0
+      ],
+      "width_m": 0.821,
+      "height_m": 0.257,
+      "area_sqm": 0.211,
+      "ground_distance_m": 1.56,
+      "frame_number": 9,
+      "timestamp_sec": 0.30329285714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Partial depth patching as per IRC:81.",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 0.211,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 633
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 0.211,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 21.1
+        },
+        {
+          "item": "Sealant",
+          "quantity": 0.211,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 42.2
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1696.3,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.211
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2630680799484253,
+      "bbox_pixels": [
+        3057.3017578125,
+        879.5994873046875,
+        3840.0,
+        2145.7294921875
+      ],
+      "width_m": 1.397,
+      "height_m": 2.824,
+      "area_sqm": 3.944,
+      "ground_distance_m": 1.71,
+      "frame_number": 9,
+      "timestamp_sec": 0.30329285714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Hot Mix Asphalt (HMA) overlay as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 3.944,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 11832
+        },
+        {
+          "item": "Crack Sealing Material",
+          "quantity": 0.5,
+          "unit": "kg",
+          "rate": 200,
+          "amount": 100
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 12932,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.944
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.27947184443473816,
+      "bbox_pixels": [
+        3058.538330078125,
+        951.9371337890625,
+        3840.0,
+        2100.374267578125
+      ],
+      "width_m": 1.389,
+      "height_m": 2.428,
+      "area_sqm": 3.373,
+      "ground_distance_m": 1.71,
+      "frame_number": 10,
+      "timestamp_sec": 0.3369920634920635,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Overlay with hot mix asphalt as per IRC:81 recommendations.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 3.373,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 8432.5
+        },
+        {
+          "item": "Crack sealing material",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 1000,
+          "amount": 1000
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 10432.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.373
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.38646024465560913,
+      "bbox_pixels": [
+        1.903564453125,
+        471.89996337890625,
+        3829.543212890625,
+        2160.0
+      ],
+      "width_m": 7.33,
+      "height_m": 8.602,
+      "area_sqm": 63.051,
+      "ground_distance_m": 1.84,
+      "frame_number": 11,
+      "timestamp_sec": 0.3706912698412698,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method is Patch Repair as per IRC:81, which involves removing the damaged surface and replacing it with new material.",
+      "materials": [
+        {
+          "item": "Asphalt Concrete",
+          "quantity": 63.051,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 157627.5
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 5,
+          "unit": "liters",
+          "rate": 80,
+          "amount": 400
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 500,
+        "amount": 1500
+      },
+      "total_cost": 159527.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 63.051
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3404853940010071,
+      "bbox_pixels": [
+        2380.41943359375,
+        1844.486328125,
+        2625.73095703125,
+        2100.656982421875
+      ],
+      "width_m": 0.403,
+      "height_m": 0.433,
+      "area_sqm": 0.175,
+      "ground_distance_m": 1.58,
+      "frame_number": 11,
+      "timestamp_sec": 0.3706912698412698,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair with an overlay for alligator cracks, as recommended by IRC:81.",
+      "materials": [
+        {
+          "item": "Asphalt Mix",
+          "quantity": 0.175,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 437.5
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 300,
+          "amount": 150
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1587.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.175
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2528018355369568,
+      "bbox_pixels": [
+        2339.060302734375,
+        1810.198974609375,
+        2653.209228515625,
+        2049.95068359375
+      ],
+      "width_m": 0.519,
+      "height_m": 0.407,
+      "area_sqm": 0.211,
+      "ground_distance_m": 1.59,
+      "frame_number": 12,
+      "timestamp_sec": 0.4043904761904762,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold Mix Asphalt Repair (IRC:81)",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 0.211,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 633
+        },
+        {
+          "item": "Sealant",
+          "quantity": 0.211,
+          "unit": "m\u00b2",
+          "rate": 300,
+          "amount": 63.3
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1696.3,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.211
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.4756261110305786,
+      "bbox_pixels": [
+        11.478515625,
+        437.80169677734375,
+        3604.15576171875,
+        2160.0
+      ],
+      "width_m": 6.934,
+      "height_m": 10.493,
+      "area_sqm": 72.758,
+      "ground_distance_m": 1.85,
+      "frame_number": 13,
+      "timestamp_sec": 0.43808968253968256,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair (as per IRC:81)",
+      "materials": [
+        {
+          "item": "Gravel base",
+          "quantity": 5,
+          "unit": "m\u00b3",
+          "rate": 1500,
+          "amount": 7500
+        },
+        {
+          "item": "Bituminous mix",
+          "quantity": 2,
+          "unit": "m\u00b3",
+          "rate": 3000,
+          "amount": 6000
+        },
+        {
+          "item": "Sealant",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 400,
+          "amount": 400
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 14900,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 72.758
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.39226725697517395,
+      "bbox_pixels": [
+        2440.878662109375,
+        1757.6561279296875,
+        2698.717529296875,
+        2005.1920166015625
+      ],
+      "width_m": 0.428,
+      "height_m": 0.423,
+      "area_sqm": 0.181,
+      "ground_distance_m": 1.6,
+      "frame_number": 13,
+      "timestamp_sec": 0.43808968253968256,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to use patching with a hot mix asphalt overlay to restore the surface integrity and prevent further deterioration.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.181,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 543
+        },
+        {
+          "item": "Primer",
+          "quantity": 0.181,
+          "unit": "L",
+          "rate": 200,
+          "amount": 36.2
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 0.181,
+          "unit": "m\u00b2",
+          "rate": 150,
+          "amount": 27.15
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1606.35,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.181
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.31226542592048645,
+      "bbox_pixels": [
+        3478.453857421875,
+        1549.5582275390625,
+        3837.025634765625,
+        1846.532958984375
+      ],
+      "width_m": 0.613,
+      "height_m": 0.524,
+      "area_sqm": 0.321,
+      "ground_distance_m": 1.64,
+      "frame_number": 13,
+      "timestamp_sec": 0.43808968253968256,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot-poured sealant as per IRC:81",
+      "materials": [
+        {
+          "item": "Hot-poured sealant",
+          "quantity": 0.5,
+          "unit": "m\u00b3",
+          "rate": 2000,
+          "amount": 1000
+        },
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 3000,
+          "amount": 300
+        },
+        {
+          "item": "Emulsion for priming",
+          "quantity": 0.05,
+          "unit": "m\u00b3",
+          "rate": 2500,
+          "amount": 125
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2425,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.321
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.30972903966903687,
+      "bbox_pixels": [
+        2481.8994140625,
+        1823.189208984375,
+        3544.07470703125,
+        2157.34716796875
+      ],
+      "width_m": 1.743,
+      "height_m": 0.565,
+      "area_sqm": 0.984,
+      "ground_distance_m": 1.58,
+      "frame_number": 13,
+      "timestamp_sec": 0.43808968253968256,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 3000,
+          "amount": 3000
+        },
+        {
+          "item": "Prime Coat",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 2000,
+          "amount": 2000
+        },
+        {
+          "item": "Gravel Base",
+          "quantity": 0.5,
+          "unit": "m\u00b3",
+          "rate": 1500,
+          "amount": 750
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.05,
+          "unit": "m\u00b3",
+          "rate": 4500,
+          "amount": 2250
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 17000,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.984
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.38921332359313965,
+      "bbox_pixels": [
+        4.680908203125,
+        707.3924560546875,
+        3819.42333984375,
+        2160.0
+      ],
+      "width_m": 6.976,
+      "height_m": 3.947,
+      "area_sqm": 27.535,
+      "ground_distance_m": 1.76,
+      "frame_number": 14,
+      "timestamp_sec": 0.47178888888888887,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching (IRC:81)",
+      "materials": [
+        {
+          "item": "Asphalt Mix",
+          "quantity": 2.5,
+          "unit": "ton",
+          "rate": 3500,
+          "amount": 8750
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 1.5,
+          "unit": "ton",
+          "rate": 1500,
+          "amount": 2250
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 200,
+          "unit": "liters",
+          "rate": 60,
+          "amount": 12000
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 600,
+        "amount": 1800
+      },
+      "total_cost": 30900,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 27.535
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.323167085647583,
+      "bbox_pixels": [
+        2772.25146484375,
+        1855.185791015625,
+        3683.07666015625,
+        2159.81982421875
+      ],
+      "width_m": 1.492,
+      "height_m": 0.514,
+      "area_sqm": 0.766,
+      "ground_distance_m": 1.57,
+      "frame_number": 14,
+      "timestamp_sec": 0.47178888888888887,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full Depth Patch Repair (IRC:81)",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.766,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2298
+        },
+        {
+          "item": "Bituminous Prime Coat",
+          "quantity": 0.766,
+          "unit": "m\u00b2",
+          "rate": 50,
+          "amount": 38.3
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 0.766,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 153.2
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3489.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.766
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3128099739551544,
+      "bbox_pixels": [
+        3500.96337890625,
+        1535.561279296875,
+        3836.361328125,
+        1804.25830078125
+      ],
+      "width_m": 0.576,
+      "height_m": 0.476,
+      "area_sqm": 0.274,
+      "ground_distance_m": 1.65,
+      "frame_number": 14,
+      "timestamp_sec": 0.47178888888888887,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot applied sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot applied sealant",
+          "quantity": 0.3,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 60
+        },
+        {
+          "item": "Crack filling material",
+          "quantity": 0.274,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 959
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2019,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.274
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.3067947030067444,
+      "bbox_pixels": [
+        3491.3291015625,
+        1279.298583984375,
+        3663.03662109375,
+        1533.869384765625
+      ],
+      "width_m": 0.317,
+      "height_m": 0.486,
+      "area_sqm": 0.154,
+      "ground_distance_m": 1.77,
+      "frame_number": 14,
+      "timestamp_sec": 0.47178888888888887,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Pothole patching using hot mix asphalt as per IRC:81 recommendations.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.154,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 462
+        },
+        {
+          "item": "Bitumen Emulsion (for tack coat)",
+          "quantity": 0.154,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 31
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1493,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.154
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.30081579089164734,
+      "bbox_pixels": [
+        2486.575927734375,
+        1733.71875,
+        2727.67529296875,
+        1952.3016357421875
+      ],
+      "width_m": 0.403,
+      "height_m": 0.375,
+      "area_sqm": 0.151,
+      "ground_distance_m": 1.6,
+      "frame_number": 14,
+      "timestamp_sec": 0.47178888888888887,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair using Hot Mix Asphalt as per IRC:81",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.151,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 377.5
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.151,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 226.5
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1604,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.151
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.5833825469017029,
+      "bbox_pixels": [
+        2.1416015625,
+        672.7271118164062,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.061,
+      "height_m": 4.277,
+      "area_sqm": 30.201,
+      "ground_distance_m": 1.77,
+      "frame_number": 15,
+      "timestamp_sec": 0.5054880952380952,
+      "valid": true
+    },
+    "cost_estimate": {
+      "defect_type": "Road",
+      "area_sqm": 30.201,
+      "severity": "high",
+      "base_rate_per_sqm": 4000,
+      "total_cost": 120804.0,
+      "currency": "\u20b9",
+      "method": "fallback_rule_based",
+      "boq": {
+        "items": [
+          {
+            "description": "Road Repair",
+            "quantity": 30.201,
+            "unit": "m\u00b2",
+            "rate": 4000,
+            "amount": 120804.0
+          }
+        ],
+        "labor_percentage": 20,
+        "overhead_percentage": 10
+      },
+      "success": true
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2736724317073822,
+      "bbox_pixels": [
+        2897.350341796875,
+        1866.5364990234375,
+        3810.5537109375,
+        2160.0
+      ],
+      "width_m": 1.495,
+      "height_m": 0.494,
+      "area_sqm": 0.739,
+      "ground_distance_m": 1.57,
+      "frame_number": 15,
+      "timestamp_sec": 0.5054880952380952,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Localized patch repair as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 0.739,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2217
+        },
+        {
+          "item": "Sealant",
+          "quantity": 0.739,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 1478
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4695,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.739
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.44757115840911865,
+      "bbox_pixels": [
+        3462.476806640625,
+        1974.8759765625,
+        3837.59765625,
+        2160.0
+      ],
+      "width_m": 0.611,
+      "height_m": 0.31,
+      "area_sqm": 0.189,
+      "ground_distance_m": 1.56,
+      "frame_number": 16,
+      "timestamp_sec": 0.5391873015873015,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using hot mix asphalt as per IRC:81 guidelines. This involves removing the damaged area and replacing it with a new layer of hot mix asphalt.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.189,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 283.5
+        },
+        {
+          "item": "Aggregate Base",
+          "quantity": 0.189,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 189
+        },
+        {
+          "item": "Bitumen Emulsion",
+          "quantity": 0.189,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 37.8
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1509.3,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.189
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.3991146683692932,
+      "bbox_pixels": [
+        2.35693359375,
+        708.5839233398438,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.017,
+      "height_m": 3.937,
+      "area_sqm": 27.621,
+      "ground_distance_m": 1.76,
+      "frame_number": 16,
+      "timestamp_sec": 0.5391873015873015,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method is patch repair as per IRC: 81, which involves cutting out the damaged area and replacing it with new material.",
+      "materials": [
+        {
+          "item": "Bituminous mix (Hot Mix Asphalt)",
+          "quantity": 27.621,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 69052.5
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 600,
+        "amount": 1800
+      },
+      "total_cost": 70852.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 27.621
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.304849773645401,
+      "bbox_pixels": [
+        2530.7529296875,
+        1688.742919921875,
+        3832.065185546875,
+        2160.0
+      ],
+      "width_m": 2.151,
+      "height_m": 0.805,
+      "area_sqm": 1.732,
+      "ground_distance_m": 1.59,
+      "frame_number": 16,
+      "timestamp_sec": 0.5391873015873015,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Partial depth patching as per IRC:81",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 0.5,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 1500
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.2,
+          "unit": "ton",
+          "rate": 1500,
+          "amount": 300
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.05,
+          "unit": "ton",
+          "rate": 5000,
+          "amount": 250
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3050,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 1.732
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.2861229181289673,
+      "bbox_pixels": [
+        3545.80078125,
+        1265.9871826171875,
+        3728.3583984375,
+        1510.470703125
+      ],
+      "width_m": 0.339,
+      "height_m": 0.47,
+      "area_sqm": 0.16,
+      "ground_distance_m": 1.78,
+      "frame_number": 16,
+      "timestamp_sec": 0.5391873015873015,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for patch defects as per IRC:81 involves the removal of the defective patch area, preparation of the base, and filling with suitable material such as bituminous mix or concrete.",
+      "materials": [
+        {
+          "item": "Bituminous Mix",
+          "quantity": 0.16,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 480
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.16,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 320
+        },
+        {
+          "item": "Prime Coat",
+          "quantity": 0.16,
+          "unit": "m\u00b2",
+          "rate": 500,
+          "amount": 80
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1880,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.16
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.44091519713401794,
+      "bbox_pixels": [
+        3583.939453125,
+        1252.928466796875,
+        3768.35595703125,
+        1486.1240234375
+      ],
+      "width_m": 0.345,
+      "height_m": 0.451,
+      "area_sqm": 0.156,
+      "ground_distance_m": 1.8,
+      "frame_number": 17,
+      "timestamp_sec": 0.572886507936508,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81 guidelines. This involves cutting out the damaged area and replacing it with new asphalt or concrete material.",
+      "materials": [
+        {
+          "item": "Asphalt for patching",
+          "quantity": 0.156,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 468
+        },
+        {
+          "item": "Tack coat",
+          "quantity": 0.156,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 31.2
+        },
+        {
+          "item": "Additional materials (e.g., aggregates, binder)",
+          "quantity": 0.156,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 156
+        }
+      ],
+      "labor": {
+        "person_days": 1,
+        "rate_per_day": 500,
+        "amount": 500
+      },
+      "total_cost": 1155.2,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.156
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.3626047372817993,
+      "bbox_pixels": [
+        5.981689453125,
+        645.813720703125,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.088,
+      "height_m": 4.577,
+      "area_sqm": 32.438,
+      "ground_distance_m": 1.77,
+      "frame_number": 17,
+      "timestamp_sec": 0.572886507936508,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing as per IRC:81 guidelines to restore the surface and ensure proper drainage.",
+      "materials": [
+        {
+          "item": "Asphalt mix",
+          "quantity": 32.438,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 64876
+        },
+        {
+          "item": "Bitumen emulsion (for bonding)",
+          "quantity": 2,
+          "unit": "L",
+          "rate": 100,
+          "amount": 200
+        },
+        {
+          "item": "Aggregate for surface course",
+          "quantity": 2,
+          "unit": "m\u00b3",
+          "rate": 3000,
+          "amount": 6000
+        }
+      ],
+      "labor": {
+        "person_days": 3,
+        "rate_per_day": 500,
+        "amount": 1500
+      },
+      "total_cost": 72476,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 32.438
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2810905873775482,
+      "bbox_pixels": [
+        2640.938720703125,
+        1672.0081787109375,
+        3835.50732421875,
+        2160.0
+      ],
+      "width_m": 1.977,
+      "height_m": 0.835,
+      "area_sqm": 1.651,
+      "ground_distance_m": 1.59,
+      "frame_number": 17,
+      "timestamp_sec": 0.572886507936508,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair (IRC:81)",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 1.651,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 4953
+        },
+        {
+          "item": "Bituminous Binder",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 20000,
+          "amount": 2000
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 1.651,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 165.1
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 8118.1,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 1.651
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.3999296724796295,
+      "bbox_pixels": [
+        5.4287109375,
+        639.976318359375,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.096,
+      "height_m": 4.647,
+      "area_sqm": 32.98,
+      "ground_distance_m": 1.78,
+      "frame_number": 18,
+      "timestamp_sec": 0.6065857142857143,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Pothole patching and resurfacing as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 3.3,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 9900
+        },
+        {
+          "item": "Stone chips",
+          "quantity": 0.75,
+          "unit": "ton",
+          "rate": 2500,
+          "amount": 1875
+        },
+        {
+          "item": "Bitumen emulsion",
+          "quantity": 0.15,
+          "unit": "ton",
+          "rate": 4000,
+          "amount": 600
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 13275,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 32.98
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3010026216506958,
+      "bbox_pixels": [
+        3082.103759765625,
+        1855.9610595703125,
+        3722.66748046875,
+        2064.2119140625
+      ],
+      "width_m": 1.055,
+      "height_m": 0.352,
+      "area_sqm": 0.372,
+      "ground_distance_m": 1.58,
+      "frame_number": 18,
+      "timestamp_sec": 0.6065857142857143,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using hot mix asphalt as recommended by IRC:81 for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.372,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 744
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1744,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.372
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.5291734337806702,
+      "bbox_pixels": [
+        3637.0927734375,
+        1245.7357177734375,
+        3838.60986328125,
+        1471.2802734375
+      ],
+      "width_m": 0.379,
+      "height_m": 0.438,
+      "area_sqm": 0.166,
+      "ground_distance_m": 1.81,
+      "frame_number": 19,
+      "timestamp_sec": 0.6402849206349206,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching using bituminous material as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix for patching",
+          "quantity": 0.166,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 332
+        },
+        {
+          "item": "Crushed stone aggregate",
+          "quantity": 0.166,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 249
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1881,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.166
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.4495489299297333,
+      "bbox_pixels": [
+        4.8006591796875,
+        612.74853515625,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.134,
+      "height_m": 5.011,
+      "area_sqm": 35.747,
+      "ground_distance_m": 1.79,
+      "frame_number": 19,
+      "timestamp_sec": 0.6402849206349206,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full depth patching as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 35.747,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 89367.5
+        },
+        {
+          "item": "Aggregate base",
+          "quantity": 10,
+          "unit": "m\u00b3",
+          "rate": 1500,
+          "amount": 15000
+        }
+      ],
+      "labor": {
+        "person_days": 4,
+        "rate_per_day": 500,
+        "amount": 2000
+      },
+      "total_cost": 106367.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 35.747
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.38072049617767334,
+      "bbox_pixels": [
+        2650.593017578125,
+        1612.001708984375,
+        3828.744140625,
+        2151.026123046875
+      ],
+      "width_m": 1.958,
+      "height_m": 0.929,
+      "area_sqm": 1.819,
+      "ground_distance_m": 1.6,
+      "frame_number": 19,
+      "timestamp_sec": 0.6402849206349206,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to remove the distressed area and replace it with new asphalt. This involves routing the cracks and applying a patching material to ensure structural integrity.",
+      "materials": [
+        {
+          "item": "Asphalt Patch",
+          "quantity": 1.819,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 6366.5
+        },
+        {
+          "item": "Prime Coat",
+          "quantity": 0.5,
+          "unit": "L",
+          "rate": 200,
+          "amount": 100
+        },
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 1.819,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 5457
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 12923.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 1.819
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.426842600107193,
+      "bbox_pixels": [
+        3668.3935546875,
+        1257.0640869140625,
+        3838.588623046875,
+        1466.96484375
+      ],
+      "width_m": 0.32,
+      "height_m": 0.407,
+      "area_sqm": 0.13,
+      "ground_distance_m": 1.8,
+      "frame_number": 20,
+      "timestamp_sec": 0.673984126984127,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching using bituminous material as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 0.13,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 390
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.13,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 130
+        },
+        {
+          "item": "Emulsified bitumen",
+          "quantity": 0.13,
+          "unit": "m\u00b2",
+          "rate": 700,
+          "amount": 91
+        }
+      ],
+      "labor": {
+        "person_days": 1,
+        "rate_per_day": 500,
+        "amount": 500
+      },
+      "total_cost": 1111,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.13
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3057800829410553,
+      "bbox_pixels": [
+        3475.416748046875,
+        1812.106201171875,
+        3837.14306640625,
+        2025.0941162109375
+      ],
+      "width_m": 0.598,
+      "height_m": 0.362,
+      "area_sqm": 0.217,
+      "ground_distance_m": 1.59,
+      "frame_number": 20,
+      "timestamp_sec": 0.673984126984127,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks as per IRC:81 is to carry out localized patching with hot mix asphalt after preparing the surface properly.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.217,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 759.5
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.1,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 20
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1779.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.217
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.4219549596309662,
+      "bbox_pixels": [
+        3692.61328125,
+        1296.1109619140625,
+        3838.42822265625,
+        1459.814208984375
+      ],
+      "width_m": 0.272,
+      "height_m": 0.315,
+      "area_sqm": 0.086,
+      "ground_distance_m": 1.79,
+      "frame_number": 21,
+      "timestamp_sec": 0.7076833333333333,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full-depth patch repair as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Asphalt mix",
+          "quantity": 0.086,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 215
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.086,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 86
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.086,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 258
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1549,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.086
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.34698644280433655,
+      "bbox_pixels": [
+        2772.98388671875,
+        1624.66845703125,
+        3818.22314453125,
+        2041.927001953125
+      ],
+      "width_m": 1.748,
+      "height_m": 0.721,
+      "area_sqm": 1.261,
+      "ground_distance_m": 1.61,
+      "frame_number": 21,
+      "timestamp_sec": 0.7076833333333333,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to remove the damaged pavement and replace it with new asphalt. This involves milling the affected area and applying a suitable patching material.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 1.261,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 3783
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4783,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 1.261
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2991017699241638,
+      "bbox_pixels": [
+        3523.68994140625,
+        1905.2578125,
+        3837.764892578125,
+        2097.1025390625
+      ],
+      "width_m": 0.515,
+      "height_m": 0.323,
+      "area_sqm": 0.166,
+      "ground_distance_m": 1.57,
+      "frame_number": 21,
+      "timestamp_sec": 0.7076833333333333,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using a hot mix of bituminous material as per IRC: 81.",
+      "materials": [
+        {
+          "item": "Hot mix bituminous material",
+          "quantity": 0.166,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 498
+        },
+        {
+          "item": "Crack sealant",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 100
+        }
+      ],
+      "labor": {
+        "person_days": 1,
+        "rate_per_day": 500,
+        "amount": 500
+      },
+      "total_cost": 1098,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.166
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.27216067910194397,
+      "bbox_pixels": [
+        5.66162109375,
+        479.338623046875,
+        3839.73046875,
+        2160.0
+      ],
+      "width_m": 7.33,
+      "height_m": 8.28,
+      "area_sqm": 60.689,
+      "ground_distance_m": 1.84,
+      "frame_number": 21,
+      "timestamp_sec": 0.7076833333333333,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix for patching",
+          "quantity": 60.689,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 121378
+        },
+        {
+          "item": "Seal coat material",
+          "quantity": 60.689,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 60689
+        }
+      ],
+      "labor": {
+        "person_days": 4,
+        "rate_per_day": 500,
+        "amount": 2000
+      },
+      "total_cost": 203067,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 60.689
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.3495059907436371,
+      "bbox_pixels": [
+        4.308837890625,
+        467.970703125,
+        3840.0,
+        2160.0
+      ],
+      "width_m": 7.352,
+      "height_m": 8.783,
+      "area_sqm": 64.571,
+      "ground_distance_m": 1.84,
+      "frame_number": 22,
+      "timestamp_sec": 0.7413825396825396,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Pothole Repair using Cold Mix Asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 64.571,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 129142
+        }
+      ],
+      "labor": {
+        "person_days": 4,
+        "rate_per_day": 500,
+        "amount": 2000
+      },
+      "total_cost": 131142,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 64.571
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.32115674018859863,
+      "bbox_pixels": [
+        3602.313720703125,
+        1713.9656982421875,
+        3837.796142578125,
+        1882.8929443359375
+      ],
+      "width_m": 0.396,
+      "height_m": 0.292,
+      "area_sqm": 0.115,
+      "ground_distance_m": 1.61,
+      "frame_number": 26,
+      "timestamp_sec": 0.8761793650793651,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.115,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 287.5
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 500,
+          "amount": 250
+        },
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 0.115,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 230
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1767.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 0.115
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.303933322429657,
+      "bbox_pixels": [
+        3052.110595703125,
+        992.8428955078125,
+        3838.720703125,
+        1653.8753662109375
+      ],
+      "width_m": 1.501,
+      "height_m": 1.396,
+      "area_sqm": 2.095,
+      "ground_distance_m": 1.83,
+      "frame_number": 27,
+      "timestamp_sec": 0.9098785714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks as per IRC:81 is to use a combination of patching and sealant application to restore the pavement integrity.",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 1.5,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 4500
+        },
+        {
+          "item": "Sealant",
+          "quantity": 2,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 400
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 2.095,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 209.5
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6410,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 2.095
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.26068440079689026,
+      "bbox_pixels": [
+        1740.2325439453125,
+        1328.59814453125,
+        3804.971435546875,
+        1894.6680908203125
+      ],
+      "width_m": 3.593,
+      "height_m": 1.035,
+      "area_sqm": 3.719,
+      "ground_distance_m": 1.67,
+      "frame_number": 27,
+      "timestamp_sec": 0.9098785714285714,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81 guidelines for alligator cracks involves cutting back the damaged area and replacing it with hot mix asphalt.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 3.719,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 11157
+        },
+        {
+          "item": "Emulsified Asphalt (for tack coat)",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 100,
+          "amount": 50
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 12207,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.719
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.35587283968925476,
+      "bbox_pixels": [
+        22.3121337890625,
+        1420.7098388671875,
+        2387.71240234375,
+        1547.890869140625
+      ],
+      "width_m": 4.256,
+      "height_m": 0.235,
+      "area_sqm": 1.001,
+      "ground_distance_m": 1.73,
+      "frame_number": 29,
+      "timestamp_sec": 0.9772769841269842,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Overlay method as recommended by IRC:81 for cracks and localized defects.",
+      "materials": [
+        {
+          "item": "Bitumen Emulsion",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 150,
+          "amount": 75
+        },
+        {
+          "item": "Aggregate for Patchwork",
+          "quantity": 1.001,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 2002
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 3077,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.001
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Pothole",
+      "confidence": 0.4148389995098114,
+      "bbox_pixels": [
+        281.1780700683594,
+        2079.264404296875,
+        599.929443359375,
+        2160.0
+      ],
+      "width_m": 0.517,
+      "height_m": 0.134,
+      "area_sqm": 0.07,
+      "ground_distance_m": 1.56,
+      "frame_number": 31,
+      "timestamp_sec": 1.0446753968253968,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold mix asphalt repair as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 0.07,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 210
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1210,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Pothole",
+      "area_sqm": 0.07
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Pothole",
+      "confidence": 0.3949139714241028,
+      "bbox_pixels": [
+        289.445068359375,
+        2019.954345703125,
+        684.6633911132812,
+        2160.0
+      ],
+      "width_m": 0.643,
+      "height_m": 0.234,
+      "area_sqm": 0.15,
+      "ground_distance_m": 1.56,
+      "frame_number": 32,
+      "timestamp_sec": 1.078374603174603,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold mix asphalt patching as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 0.15,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 450
+        }
+      ],
+      "labor": {
+        "person_days": 1,
+        "rate_per_day": 500,
+        "amount": 500
+      },
+      "total_cost": 950,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Pothole",
+      "area_sqm": 0.15
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.27280154824256897,
+      "bbox_pixels": [
+        369.24609375,
+        1964.230224609375,
+        768.595703125,
+        2140.236328125
+      ],
+      "width_m": 0.652,
+      "height_m": 0.295,
+      "area_sqm": 0.192,
+      "ground_distance_m": 1.57,
+      "frame_number": 33,
+      "timestamp_sec": 1.1120738095238096,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching using hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.192,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 576
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.01,
+          "unit": "m\u00b3",
+          "rate": 5000,
+          "amount": 50
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 1500,
+          "amount": 150
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1776,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.192
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.31714701652526855,
+      "bbox_pixels": [
+        464.9857177734375,
+        1914.89501953125,
+        847.9237670898438,
+        2081.34228515625
+      ],
+      "width_m": 0.628,
+      "height_m": 0.28,
+      "area_sqm": 0.176,
+      "ground_distance_m": 1.57,
+      "frame_number": 34,
+      "timestamp_sec": 1.145773015873016,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair as per IRC:81 guidelines involves cutting out the defective area and replacing it with new material.",
+      "materials": [
+        {
+          "item": "Asphalt (for patching)",
+          "quantity": 0.176,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 616
+        },
+        {
+          "item": "Aggregate (for base)",
+          "quantity": 0.176,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 264
+        },
+        {
+          "item": "Bitumen (for binding)",
+          "quantity": 0.176,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 352
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2232,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.176
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.2954290807247162,
+      "bbox_pixels": [
+        536.9876098632812,
+        1865.258544921875,
+        923.2474975585938,
+        2027.2896728515625
+      ],
+      "width_m": 0.637,
+      "height_m": 0.274,
+      "area_sqm": 0.175,
+      "ground_distance_m": 1.58,
+      "frame_number": 35,
+      "timestamp_sec": 1.1794722222222223,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Pothole repair using patching method as per IRC:81.",
+      "materials": [
+        {
+          "item": "Asphalt mix",
+          "quantity": 0.175,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 525
+        },
+        {
+          "item": "Crushed stone base",
+          "quantity": 0.175,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 175
+        },
+        {
+          "item": "Bitumen emulsion",
+          "quantity": 0.175,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 35
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1735,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.175
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.25061672925949097,
+      "bbox_pixels": [
+        624.0206909179688,
+        1825.2269287109375,
+        995.2728881835938,
+        1979.9012451171875
+      ],
+      "width_m": 0.615,
+      "height_m": 0.263,
+      "area_sqm": 0.162,
+      "ground_distance_m": 1.59,
+      "frame_number": 36,
+      "timestamp_sec": 1.2131714285714286,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching of the defective area to restore surface integrity and prevent further deterioration.",
+      "materials": [
+        {
+          "item": "Asphalt mix",
+          "quantity": 0.162,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 486
+        },
+        {
+          "item": "Tack coat",
+          "quantity": 0.162,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 32.4
+        },
+        {
+          "item": "Cold mix or bitumen emulsion",
+          "quantity": 0.162,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 243
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1761.4,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.162
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Patch",
+      "confidence": 0.28761035203933716,
+      "bbox_pixels": [
+        704.6846313476562,
+        1793.89453125,
+        1052.9659423828125,
+        1938.312744140625
+      ],
+      "width_m": 0.58,
+      "height_m": 0.247,
+      "area_sqm": 0.143,
+      "ground_distance_m": 1.6,
+      "frame_number": 37,
+      "timestamp_sec": 1.2468706349206349,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold mix patching as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 0.143,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 429
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1429,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Patch",
+      "area_sqm": 0.143
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.42356106638908386,
+      "bbox_pixels": [
+        72.9538803100586,
+        2032.8524169921875,
+        240.327392578125,
+        2158.22509765625
+      ],
+      "width_m": 0.272,
+      "height_m": 0.209,
+      "area_sqm": 0.057,
+      "ground_distance_m": 1.56,
+      "frame_number": 40,
+      "timestamp_sec": 1.347968253968254,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Sealing of Crack using Hot Mix Sealant",
+      "materials": [
+        {
+          "item": "Hot Mix Sealant",
+          "quantity": 0.057,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 171
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1171,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.057
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.49227359890937805,
+      "bbox_pixels": [
+        114.78369140625,
+        1981.07958984375,
+        322.0655822753906,
+        2144.76416015625
+      ],
+      "width_m": 0.338,
+      "height_m": 0.274,
+      "area_sqm": 0.093,
+      "ground_distance_m": 1.56,
+      "frame_number": 41,
+      "timestamp_sec": 1.3816674603174603,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot pour sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot pour sealant",
+          "quantity": 0.093,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 279
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1279,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.093
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.28028473258018494,
+      "bbox_pixels": [
+        205.45623779296875,
+        1933.1312255859375,
+        403.5000305175781,
+        2105.828125
+      ],
+      "width_m": 0.324,
+      "height_m": 0.29,
+      "area_sqm": 0.094,
+      "ground_distance_m": 1.57,
+      "frame_number": 42,
+      "timestamp_sec": 1.4153666666666667,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Surface sealing using hot applied sealant as per IRC:81 recommendations for treating cracks.",
+      "materials": [
+        {
+          "item": "Hot Applied Sealant",
+          "quantity": 0.094,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 282
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1282,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.094
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3084650933742523,
+      "bbox_pixels": [
+        268.81048583984375,
+        1908.31103515625,
+        457.0483093261719,
+        2060.167724609375
+      ],
+      "width_m": 0.309,
+      "height_m": 0.256,
+      "area_sqm": 0.079,
+      "ground_distance_m": 1.58,
+      "frame_number": 43,
+      "timestamp_sec": 1.449065873015873,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method is to use a surface treatment such as a hot mix overlay, as per IRC:81 guidelines. This involves cleaning the crack and applying an appropriate sealant followed by a surface overlay to ensure durability.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.079,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 237
+        },
+        {
+          "item": "Sealant",
+          "quantity": 1,
+          "unit": "kg",
+          "rate": 200,
+          "amount": 200
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1437,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.079
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.4650329351425171,
+      "bbox_pixels": [
+        3142.22705078125,
+        1222.4549560546875,
+        3839.1630859375,
+        1552.115478515625
+      ],
+      "width_m": 1.296,
+      "height_m": 0.638,
+      "area_sqm": 0.827,
+      "ground_distance_m": 1.79,
+      "frame_number": 47,
+      "timestamp_sec": 1.5838626984126984,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81",
+      "materials": [
+        {
+          "item": "Bituminous material",
+          "quantity": 0.827,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2481
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.827,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 1240.5
+        },
+        {
+          "item": "Sealant",
+          "quantity": 0.827,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 1654
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 5375.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.827
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3300228416919708,
+      "bbox_pixels": [
+        3279.150146484375,
+        1212.482421875,
+        3838.3974609375,
+        1505.288818359375
+      ],
+      "width_m": 1.052,
+      "height_m": 0.572,
+      "area_sqm": 0.602,
+      "ground_distance_m": 1.81,
+      "frame_number": 53,
+      "timestamp_sec": 1.7860579365079365,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Cold Mix Asphalt Repair as per IRC:81 recommendations.",
+      "materials": [
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 0.602,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 1806
+        },
+        {
+          "item": "Sealant",
+          "quantity": 0.602,
+          "unit": "m\u00b2",
+          "rate": 500,
+          "amount": 301
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4107,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.602
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2523566782474518,
+      "bbox_pixels": [
+        0.5498771667480469,
+        2031.65771484375,
+        153.09375,
+        2156.60009765625
+      ],
+      "width_m": 0.248,
+      "height_m": 0.209,
+      "area_sqm": 0.052,
+      "ground_distance_m": 1.56,
+      "frame_number": 57,
+      "timestamp_sec": 1.920854761904762,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for Crack/L-H defects is to use a crack sealing technique with appropriate sealant material, as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.052,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 156
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 0.052,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 78
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1234,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.052
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.5047495365142822,
+      "bbox_pixels": [
+        1.0375213623046875,
+        1956.6365966796875,
+        263.1390075683594,
+        2156.814697265625
+      ],
+      "width_m": 0.427,
+      "height_m": 0.335,
+      "area_sqm": 0.143,
+      "ground_distance_m": 1.57,
+      "frame_number": 58,
+      "timestamp_sec": 1.9545539682539683,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot pour joint sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot pour joint sealant",
+          "quantity": 0.143,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 429
+        },
+        {
+          "item": "Crack filling material",
+          "quantity": 0.143,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 286
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1715,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.143
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3498513400554657,
+      "bbox_pixels": [
+        2.0708999633789062,
+        1908.5482177734375,
+        377.8978271484375,
+        2146.8525390625
+      ],
+      "width_m": 0.615,
+      "height_m": 0.401,
+      "area_sqm": 0.246,
+      "ground_distance_m": 1.57,
+      "frame_number": 59,
+      "timestamp_sec": 1.9882531746031746,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot or cold applied materials to fill the cracks and prevent water infiltration and further deterioration.",
+      "materials": [
+        {
+          "item": "Crack sealant",
+          "quantity": 0.246,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 738
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1738,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.246
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Road",
+      "confidence": 0.2742778956890106,
+      "bbox_pixels": [
+        915.7744140625,
+        891.4859619140625,
+        3824.692626953125,
+        2160.0
+      ],
+      "width_m": 5.172,
+      "height_m": 2.801,
+      "area_sqm": 14.484,
+      "ground_distance_m": 1.71,
+      "frame_number": 61,
+      "timestamp_sec": 2.0556515873015875,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching and resurfacing as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous mix",
+          "quantity": 14.484,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 28968
+        },
+        {
+          "item": "Tack coat",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 150,
+          "amount": 150
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 30918,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Road",
+      "area_sqm": 14.484
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.27210167050361633,
+      "bbox_pixels": [
+        7.02099609375,
+        1753.6680908203125,
+        651.76171875,
+        2154.8876953125
+      ],
+      "width_m": 1.062,
+      "height_m": 0.682,
+      "area_sqm": 0.724,
+      "ground_distance_m": 1.58,
+      "frame_number": 61,
+      "timestamp_sec": 2.0556515873015875,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing and patching as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Crack sealant",
+          "quantity": 0.724,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 2172
+        },
+        {
+          "item": "Patching material (bituminous)",
+          "quantity": 0.724,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 2534
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 5706,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.724
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.49223950505256653,
+      "bbox_pixels": [
+        188.5717315673828,
+        1850.6405029296875,
+        738.3475341796875,
+        2154.56689453125
+      ],
+      "width_m": 0.901,
+      "height_m": 0.513,
+      "area_sqm": 0.462,
+      "ground_distance_m": 1.57,
+      "frame_number": 62,
+      "timestamp_sec": 2.0893507936507936,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot applied sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot applied sealant",
+          "quantity": 0.5,
+          "unit": "kg",
+          "rate": 300,
+          "amount": 150
+        },
+        {
+          "item": "Crack filling material",
+          "quantity": 0.462,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 924
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2074,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.462
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.40421777963638306,
+      "bbox_pixels": [
+        922.2685546875,
+        1527.69287109375,
+        1941.42626953125,
+        2148.854248046875
+      ],
+      "width_m": 1.703,
+      "height_m": 1.083,
+      "area_sqm": 1.844,
+      "ground_distance_m": 1.6,
+      "frame_number": 62,
+      "timestamp_sec": 2.0893507936507936,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full depth patching as per IRC:81 for alligator cracks, removing the damaged surface and replacing it with new material.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 1.844,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 5532
+        },
+        {
+          "item": "Geotextile fabric",
+          "quantity": 1.844,
+          "unit": "m\u00b2",
+          "rate": 250,
+          "amount": 461
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6993,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 1.844
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3053334653377533,
+      "bbox_pixels": [
+        2.066802978515625,
+        908.8319702148438,
+        596.5230102539062,
+        1335.8670654296875
+      ],
+      "width_m": 1.272,
+      "height_m": 0.991,
+      "area_sqm": 1.261,
+      "ground_distance_m": 2.05,
+      "frame_number": 66,
+      "timestamp_sec": 2.2241476190476193,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch Repair as per IRC:81",
+      "materials": [
+        {
+          "item": "Asphalt mix for patching",
+          "quantity": 1.261,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 3783
+        },
+        {
+          "item": "Crack filling material",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 200,
+          "amount": 200
+        },
+        {
+          "item": "Binding agent",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 300,
+          "amount": 300
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6283,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.261
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3750171959400177,
+      "bbox_pixels": [
+        887.801025390625,
+        1398.41748046875,
+        2213.106689453125,
+        2139.90185546875
+      ],
+      "width_m": 2.238,
+      "height_m": 1.321,
+      "area_sqm": 2.956,
+      "ground_distance_m": 1.62,
+      "frame_number": 68,
+      "timestamp_sec": 2.291546031746032,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to perform localized patching and resurfacing as per IRC:81 guidelines, which involves removing the damaged area and replacing it with new asphalt.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt (HMA)",
+          "quantity": 2.956,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 8868
+        },
+        {
+          "item": "Tack Coat",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 100,
+          "amount": 50
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 9918,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 2.956
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.40695369243621826,
+      "bbox_pixels": [
+        909.1962890625,
+        1390.79443359375,
+        2210.231201171875,
+        2143.89501953125
+      ],
+      "width_m": 2.197,
+      "height_m": 1.344,
+      "area_sqm": 2.952,
+      "ground_distance_m": 1.62,
+      "frame_number": 69,
+      "timestamp_sec": 2.325245238095238,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracking involves patching, where the damaged area is excavated and replaced with new materials. This can include milling and overlaying.",
+      "materials": [
+        {
+          "item": "Asphalt Patch Material",
+          "quantity": 2.952,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 7380
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 8380,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 2.952
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3087683618068695,
+      "bbox_pixels": [
+        14.46826171875,
+        1329.8294677734375,
+        1165.508544921875,
+        1972.5157470703125
+      ],
+      "width_m": 1.986,
+      "height_m": 1.17,
+      "area_sqm": 2.324,
+      "ground_distance_m": 1.66,
+      "frame_number": 70,
+      "timestamp_sec": 2.3589444444444445,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Method for repairing longitudinal cracks involves cleaning the crack, applying a suitable sealant or filler, and then resurfacing the area if necessary as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Sealant",
+          "quantity": 2.5,
+          "unit": "kg",
+          "rate": 200,
+          "amount": 500
+        },
+        {
+          "item": "Cold Mix Asphalt",
+          "quantity": 1.5,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 4500
+        },
+        {
+          "item": "Aggregate for resurfacing",
+          "quantity": 1.5,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 1500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 7500,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 2.324
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.30966779589653015,
+      "bbox_pixels": [
+        195.40420532226562,
+        1403.6337890625,
+        1185.5,
+        1935.28564453125
+      ],
+      "width_m": 1.702,
+      "height_m": 0.955,
+      "area_sqm": 1.625,
+      "ground_distance_m": 1.65,
+      "frame_number": 71,
+      "timestamp_sec": 2.3926436507936506,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Repair of cracks using semi-rigid materials like epoxy or bitumen sealing as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Epoxy or Bitumen Sealant",
+          "quantity": 1.625,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 4875
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 5875,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.625
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2609189450740814,
+      "bbox_pixels": [
+        0.23523330688476562,
+        1359.481201171875,
+        105.36994171142578,
+        1473.9002685546875
+      ],
+      "width_m": 0.193,
+      "height_m": 0.216,
+      "area_sqm": 0.042,
+      "ground_distance_m": 1.77,
+      "frame_number": 72,
+      "timestamp_sec": 2.426342857142857,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot applied sealant as per IRC:81.",
+      "materials": [
+        {
+          "item": "Hot applied sealant",
+          "quantity": 0.042,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 126
+        },
+        {
+          "item": "Crack filler",
+          "quantity": 0.042,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 63
+        }
+      ],
+      "labor": {
+        "person_days": 1,
+        "rate_per_day": 500,
+        "amount": 500
+      },
+      "total_cost": 689,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.042
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2548043131828308,
+      "bbox_pixels": [
+        885.1875610351562,
+        1364.143798828125,
+        2235.05859375,
+        2154.71044921875
+      ],
+      "width_m": 2.283,
+      "height_m": 1.418,
+      "area_sqm": 3.236,
+      "ground_distance_m": 1.62,
+      "frame_number": 74,
+      "timestamp_sec": 2.4937412698412698,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full depth patching as per IRC:81 recommendations for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 2.5,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 7500
+        },
+        {
+          "item": "Bitumen",
+          "quantity": 0.2,
+          "unit": "ton",
+          "rate": 6000,
+          "amount": 1200
+        },
+        {
+          "item": "Aggregate",
+          "quantity": 1,
+          "unit": "ton",
+          "rate": 1500,
+          "amount": 1500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 10200,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.236
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.4296467900276184,
+      "bbox_pixels": [
+        878.6244506835938,
+        1326.1221923828125,
+        2361.64794921875,
+        2147.67041015625
+      ],
+      "width_m": 2.517,
+      "height_m": 1.486,
+      "area_sqm": 3.742,
+      "ground_distance_m": 1.63,
+      "frame_number": 75,
+      "timestamp_sec": 2.5274404761904763,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full-depth patching as per IRC:81 guidelines for treating alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 3.742,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 9355
+        },
+        {
+          "item": "Emulsified asphalt (tack coat)",
+          "quantity": 0.2,
+          "unit": "m\u00b2",
+          "rate": 1000,
+          "amount": 200
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 10555,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.742
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3751605451107025,
+      "bbox_pixels": [
+        341.5068054199219,
+        1315.96142578125,
+        1350.83447265625,
+        1829.7220458984375
+      ],
+      "width_m": 1.773,
+      "height_m": 0.946,
+      "area_sqm": 1.677,
+      "ground_distance_m": 1.69,
+      "frame_number": 76,
+      "timestamp_sec": 2.5611396825396824,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot poured sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot poured sealant",
+          "quantity": 1.677,
+          "unit": "m\u00b2",
+          "rate": 3500,
+          "amount": 5869.5
+        },
+        {
+          "item": "Crack filler",
+          "quantity": 1.677,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 2515.5
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 9385,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.677
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.39998993277549744,
+      "bbox_pixels": [
+        0.32297515869140625,
+        1301.57275390625,
+        307.907958984375,
+        1566.1627197265625
+      ],
+      "width_m": 0.562,
+      "height_m": 0.501,
+      "area_sqm": 0.282,
+      "ground_distance_m": 1.76,
+      "frame_number": 77,
+      "timestamp_sec": 2.594838888888889,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Hot mix asphalt patching for surface cracks and localized defects as recommended in IRC:81.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 0.282,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 846
+        },
+        {
+          "item": "Crack Sealer",
+          "quantity": 2,
+          "unit": "liters",
+          "rate": 500,
+          "amount": 1000
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2846,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.282
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.36672157049179077,
+      "bbox_pixels": [
+        289.33062744140625,
+        1217.8251953125,
+        1391.1500244140625,
+        1815.9437255859375
+      ],
+      "width_m": 1.964,
+      "height_m": 1.132,
+      "area_sqm": 2.224,
+      "ground_distance_m": 1.71,
+      "frame_number": 77,
+      "timestamp_sec": 2.594838888888889,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using appropriate sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Cold Mix Bitumen Emulsion",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 300,
+          "amount": 150
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 2.224,
+          "unit": "kg",
+          "rate": 250,
+          "amount": 556
+        },
+        {
+          "item": "Aggregate for surface dressing",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 1200,
+          "amount": 120
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1826,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 2.224
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.32664754986763,
+      "bbox_pixels": [
+        893.29833984375,
+        1190.6766357421875,
+        2713.88232421875,
+        2152.726318359375
+      ],
+      "width_m": 3.128,
+      "height_m": 1.809,
+      "area_sqm": 5.658,
+      "ground_distance_m": 1.65,
+      "frame_number": 79,
+      "timestamp_sec": 2.6622373015873015,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full-depth patching as per IRC:81 recommendations for alligator cracking.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 5.658,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 11316
+        },
+        {
+          "item": "Tack coat (emulsified asphalt)",
+          "quantity": 5.658,
+          "unit": "m\u00b2",
+          "rate": 300,
+          "amount": 1697.4
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 14613.4,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 5.658
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3576623797416687,
+      "bbox_pixels": [
+        893.3236083984375,
+        1208.924072265625,
+        2683.375,
+        2145.880615234375
+      ],
+      "width_m": 3.072,
+      "height_m": 1.751,
+      "area_sqm": 5.38,
+      "ground_distance_m": 1.65,
+      "frame_number": 82,
+      "timestamp_sec": 2.7633349206349207,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Partial Depth Repair using Hot Mix Asphalt (HMA) as per IRC: 81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt (HMA)",
+          "quantity": 5.38,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 13450
+        },
+        {
+          "item": "Tack Coat",
+          "quantity": 5.38,
+          "unit": "m\u00b2",
+          "rate": 300,
+          "amount": 1614
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 16664,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 5.38
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3556007742881775,
+      "bbox_pixels": [
+        523.3892211914062,
+        1209.5062255859375,
+        1531.2694091796875,
+        1711.376220703125
+      ],
+      "width_m": 1.827,
+      "height_m": 0.96,
+      "area_sqm": 1.754,
+      "ground_distance_m": 1.74,
+      "frame_number": 82,
+      "timestamp_sec": 2.7633349206349207,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair using hot mix asphalt as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 1.754,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 5262
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 0.5,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 100
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6362,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.754
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2924864590167999,
+      "bbox_pixels": [
+        903.7152099609375,
+        1241.421142578125,
+        2707.65771484375,
+        2149.98486328125
+      ],
+      "width_m": 3.085,
+      "height_m": 1.681,
+      "area_sqm": 5.186,
+      "ground_distance_m": 1.64,
+      "frame_number": 83,
+      "timestamp_sec": 2.797034126984127,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is localized patching, which involves removing the damaged area and replacing it with new asphalt.",
+      "materials": [
+        {
+          "item": "Asphalt Mix",
+          "quantity": 5.186,
+          "unit": "m\u00b2",
+          "rate": 2000,
+          "amount": 10372
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 11372,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 5.186
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.31170132756233215,
+      "bbox_pixels": [
+        657.1774291992188,
+        1235.9345703125,
+        1576.7647705078125,
+        1659.879638671875
+      ],
+      "width_m": 1.674,
+      "height_m": 0.808,
+      "area_sqm": 1.353,
+      "ground_distance_m": 1.75,
+      "frame_number": 84,
+      "timestamp_sec": 2.8307333333333333,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Full Depth Patch Repair as per IRC:81",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 1.5,
+          "unit": "ton",
+          "rate": 2500,
+          "amount": 3750
+        },
+        {
+          "item": "Emulsified asphalt",
+          "quantity": 0.1,
+          "unit": "ton",
+          "rate": 3000,
+          "amount": 300
+        },
+        {
+          "item": "Geotextile fabric",
+          "quantity": 1.5,
+          "unit": "m\u00b2",
+          "rate": 100,
+          "amount": 150
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 5500,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.353
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2569158673286438,
+      "bbox_pixels": [
+        177.087158203125,
+        831.9677124023438,
+        418.8241882324219,
+        964.499267578125
+      ],
+      "width_m": 0.643,
+      "height_m": 0.366,
+      "area_sqm": 0.235,
+      "ground_distance_m": 2.55,
+      "frame_number": 85,
+      "timestamp_sec": 2.86443253968254,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using Hot Pour Sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot Pour Sealant",
+          "quantity": 0.235,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 705
+        },
+        {
+          "item": "Crack Filling Material (if needed)",
+          "quantity": 0.235,
+          "unit": "m\u00b2",
+          "rate": 500,
+          "amount": 117.5
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 1822.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.235
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.49601754546165466,
+      "bbox_pixels": [
+        0.0,
+        1157.0771484375,
+        662.221923828125,
+        1730.577392578125
+      ],
+      "width_m": 1.207,
+      "height_m": 1.115,
+      "area_sqm": 1.346,
+      "ground_distance_m": 1.75,
+      "frame_number": 86,
+      "timestamp_sec": 2.898131746031746,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Crack sealing using hot applied sealant as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot applied sealant",
+          "quantity": 1.346,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 4038
+        },
+        {
+          "item": "Crack preparation tools (broom, blowers, etc.)",
+          "quantity": 1,
+          "unit": "set",
+          "rate": 1500,
+          "amount": 1500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6538,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.346
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3389657139778137,
+      "bbox_pixels": [
+        1682.3243408203125,
+        1278.89208984375,
+        2974.423095703125,
+        2138.79443359375
+      ],
+      "width_m": 2.204,
+      "height_m": 1.575,
+      "area_sqm": 3.471,
+      "ground_distance_m": 1.64,
+      "frame_number": 86,
+      "timestamp_sec": 2.898131746031746,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for alligator cracks is to perform localized patching with hot mix asphalt. This involves removing the damaged area and replacing it with new asphalt.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 3.471,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 10413
+        },
+        {
+          "item": "Geotextile Fabric",
+          "quantity": 3.471,
+          "unit": "m\u00b2",
+          "rate": 50,
+          "amount": 174
+        },
+        {
+          "item": "Sealant",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 500,
+          "amount": 500
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 12887,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.471
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.4078676402568817,
+      "bbox_pixels": [
+        882.6209106445312,
+        1226.2901611328125,
+        2500.482177734375,
+        2137.50732421875
+      ],
+      "width_m": 2.774,
+      "height_m": 1.694,
+      "area_sqm": 4.7,
+      "ground_distance_m": 1.65,
+      "frame_number": 92,
+      "timestamp_sec": 3.1003269841269843,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Localized Patch Repair as per IRC:81",
+      "materials": [
+        {
+          "item": "Asphalt Mix",
+          "quantity": 0.5,
+          "unit": "ton",
+          "rate": 2500,
+          "amount": 1250
+        },
+        {
+          "item": "Crack Sealant",
+          "quantity": 5,
+          "unit": "liters",
+          "rate": 300,
+          "amount": 1500
+        },
+        {
+          "item": "Geo-textile Fabric",
+          "quantity": 4.7,
+          "unit": "m\u00b2",
+          "rate": 200,
+          "amount": 940
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 4690,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 4.7
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.27141129970550537,
+      "bbox_pixels": [
+        2214.806396484375,
+        1665.9261474609375,
+        3840.0,
+        2153.62646484375
+      ],
+      "width_m": 2.691,
+      "height_m": 0.836,
+      "area_sqm": 2.249,
+      "ground_distance_m": 1.59,
+      "frame_number": 92,
+      "timestamp_sec": 3.1003269841269843,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Sealing of cracks using epoxy or polymer-modified sealants as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Epoxy sealant",
+          "quantity": 2.249,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 6747
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 7747,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 2.249
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.33808985352516174,
+      "bbox_pixels": [
+        1660.7113037109375,
+        1276.5784912109375,
+        2909.25537109375,
+        2141.349365234375
+      ],
+      "width_m": 2.13,
+      "height_m": 1.585,
+      "area_sqm": 3.375,
+      "ground_distance_m": 1.64,
+      "frame_number": 93,
+      "timestamp_sec": 3.1340261904761904,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patching with Hot Mix Asphalt as per IRC:81 guidelines for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 3.375,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 8437.5
+        },
+        {
+          "item": "Binder (if necessary)",
+          "quantity": 1,
+          "unit": "liters",
+          "rate": 200,
+          "amount": 200
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 9637.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.375
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2828914225101471,
+      "bbox_pixels": [
+        908.8928833007812,
+        1057.0159912109375,
+        1866.5467529296875,
+        1479.0872802734375
+      ],
+      "width_m": 1.876,
+      "height_m": 0.878,
+      "area_sqm": 1.648,
+      "ground_distance_m": 1.88,
+      "frame_number": 94,
+      "timestamp_sec": 3.167725396825397,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair as per IRC:81 guidelines for repairing longitudinal cracks in flexible pavements.",
+      "materials": [
+        {
+          "item": "Cold mix bitumen",
+          "quantity": 1.648,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 4120
+        },
+        {
+          "item": "Sealant",
+          "quantity": 1.648,
+          "unit": "liter",
+          "rate": 600,
+          "amount": 988.8
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 6108.8,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.648
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.3470887541770935,
+      "bbox_pixels": [
+        2405.791015625,
+        1650.0333251953125,
+        3838.093505859375,
+        2119.03369140625
+      ],
+      "width_m": 2.379,
+      "height_m": 0.806,
+      "area_sqm": 1.917,
+      "ground_distance_m": 1.59,
+      "frame_number": 95,
+      "timestamp_sec": 3.2014246031746034,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "The recommended repair method for Crack/L-H defects is localized patching with appropriate surface treatment as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Bituminous material for patching",
+          "quantity": 1.917,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 5751
+        },
+        {
+          "item": "Sealant for cracks",
+          "quantity": 1.917,
+          "unit": "liters",
+          "rate": 500,
+          "amount": 958.5
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 7709.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 1.917
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.3689635097980499,
+      "bbox_pixels": [
+        1686.6324462890625,
+        1238.058837890625,
+        3039.792724609375,
+        2123.061767578125
+      ],
+      "width_m": 2.321,
+      "height_m": 1.641,
+      "area_sqm": 3.807,
+      "ground_distance_m": 1.65,
+      "frame_number": 96,
+      "timestamp_sec": 3.2351238095238095,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Overlay with hot mix asphalt (HMA) as per IRC:81 guidelines.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt (HMA)",
+          "quantity": 3.807,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 9517.5
+        },
+        {
+          "item": "Sealant",
+          "quantity": 3.807,
+          "unit": "Litre",
+          "rate": 100,
+          "amount": 380.7
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 10898.2,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.807
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Crack/L-H",
+      "confidence": 0.2961551547050476,
+      "bbox_pixels": [
+        2993.23193359375,
+        1796.93115234375,
+        3837.028076171875,
+        2105.1123046875
+      ],
+      "width_m": 1.391,
+      "height_m": 0.523,
+      "area_sqm": 0.727,
+      "ground_distance_m": 1.58,
+      "frame_number": 96,
+      "timestamp_sec": 3.2351238095238095,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair method as per IRC:81 for Crack/L-H defects.",
+      "materials": [
+        {
+          "item": "Cold mix asphalt",
+          "quantity": 0.1,
+          "unit": "m\u00b3",
+          "rate": 3000,
+          "amount": 300
+        },
+        {
+          "item": "Emulsified asphalt",
+          "quantity": 0.05,
+          "unit": "m\u00b3",
+          "rate": 4000,
+          "amount": 200
+        },
+        {
+          "item": "Aggregate (size 10mm)",
+          "quantity": 0.5,
+          "unit": "m\u00b3",
+          "rate": 1500,
+          "amount": 750
+        },
+        {
+          "item": "Sealant",
+          "quantity": 2,
+          "unit": "kg",
+          "rate": 200,
+          "amount": 400
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 2650,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Crack/L-H",
+      "area_sqm": 0.727
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.2969256341457367,
+      "bbox_pixels": [
+        1648.2645263671875,
+        1223.4202880859375,
+        3053.985595703125,
+        2153.8662109375
+      ],
+      "width_m": 2.407,
+      "height_m": 1.731,
+      "area_sqm": 4.166,
+      "ground_distance_m": 1.64,
+      "frame_number": 97,
+      "timestamp_sec": 3.268823015873016,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Patch repair as per IRC:81 guidelines, which involves removing the damaged area and replacing it with new asphalt.",
+      "materials": [
+        {
+          "item": "Hot Mix Asphalt",
+          "quantity": 4.166,
+          "unit": "m\u00b2",
+          "rate": 3000,
+          "amount": 12498
+        },
+        {
+          "item": "Tack Coat",
+          "quantity": 0.5,
+          "unit": "m\u00b2",
+          "rate": 1500,
+          "amount": 750
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 14248,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 4.166
+    },
+    "success": true
+  },
+  {
+    "defect": {
+      "class": "Alligator Crack",
+      "confidence": 0.4481954872608185,
+      "bbox_pixels": [
+        1664.167236328125,
+        1253.3052978515625,
+        3016.316162109375,
+        2154.873779296875
+      ],
+      "width_m": 2.309,
+      "height_m": 1.662,
+      "area_sqm": 3.837,
+      "ground_distance_m": 1.64,
+      "frame_number": 98,
+      "timestamp_sec": 3.302522222222222,
+      "valid": true
+    },
+    "cost_estimate": {
+      "repair_method": "Hot mix asphalt overlay as per IRC:81 for alligator cracks.",
+      "materials": [
+        {
+          "item": "Hot mix asphalt",
+          "quantity": 3.837,
+          "unit": "m\u00b2",
+          "rate": 2500,
+          "amount": 9592.5
+        },
+        {
+          "item": "Emulsified asphalt",
+          "quantity": 1,
+          "unit": "litre",
+          "rate": 200,
+          "amount": 200
+        }
+      ],
+      "labor": {
+        "person_days": 2,
+        "rate_per_day": 500,
+        "amount": 1000
+      },
+      "total_cost": 10792.5,
+      "method": "llm_based",
+      "success": true,
+      "defect_type": "Alligator Crack",
+      "area_sqm": 3.837
+    },
+    "success": true
+  }
+]
